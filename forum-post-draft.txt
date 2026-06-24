@@ -1,0 +1,40 @@
+Title: [Scripts] 5 Tampermonkey scripts by chuje, including Market Sniper and Nerve Optimizer
+
+---
+
+Hey,
+
+Made five userscripts over the past few weeks. All Tampermonkey, all install from one URL, auto-update when I push changes. No account needed for most of them, just paste your own API key the first time.
+
+They have their own design (not the typical dark floating panel everyone does) and they actually do something useful rather than just showing info you could already see.
+
+Links and full descriptions at: https://torn.foid.mom/tools/my-scripts/
+
+Quick rundown:
+
+**Daily Checklist** (free)
+Shows energy, nerve, happy bars plus a task list of what you haven't done today. Drug, booster and medical cooldowns auto-tick when done. Floating panel, works on every page.
+Install: https://foid.mom/u/torn-daily.user.js
+
+**Nerve Optimizer** (free)
+On the crimes page: live nerve countdown, top 3 crimes by NNB at your current skill level, running session log so you can see your actual NNB vs expected.
+Install: https://foid.mom/u/torn-nerve.user.js
+
+**Stat Build Tracker** (free core, 50k for CSV export)
+On gym and profile pages: tracks your battle stats over time, shows daily gain rate per stat, days to the next merit milestone. 90 sessions of history stored locally. Export needs a key (trade 50k to chuje [2886081] and PM).
+Install: https://foid.mom/u/torn-stats.user.js
+
+**Travel Profit Calculator** (free)
+On the travel agency page: live profit per energy for every destination using real market prices. Tells you which country is worth visiting right now and what to buy there. Prices cached 10 minutes.
+Install: https://foid.mom/u/torn-travel.user.js
+
+**Market Sniper** (free 3 items, 500k for unlimited)
+Set price targets for specific items. Desktop notification plus in-page banner when anything drops below your target. Checks every 2 minutes. Free tier is 3 items. PRO is unlimited, plus custom interval and Discord webhook. Trade 500k to chuje [2886081] and PM for a key.
+Install: https://foid.mom/u/torn-sniper.user.js
+
+---
+
+Let me know if anything breaks, Torn's DOM changes occasionally and I'll push fixes.
+
+chuje [2886081]
+https://torn.foid.mom
